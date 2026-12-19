@@ -8,7 +8,6 @@ int main(void)
     int q;
     int i;
     char cmd[10];
-    int sp = 0;
     if (scanf("%d", &q) != 1) return 0;
 
     int stack[MAX_STACK];
@@ -18,20 +17,20 @@ int main(void)
     for(i=0;i<q;i++)
         {
 scanf("%9s",cmd);
-        }
     if(strcmp(cmd, "push")==0)
     {
-        scanf("%s",stack[sp]);
+        scanf("%d",stack[sp]);
         sp = sp + 1;
     }
-    else if(strcmp(cmd, "push")==0)
+    else if(strcmp(cmd, "pop")==0)
     {
-        scanf("%s",stack[sp]);
+        scanf("%d",stack[sp]);
         sp = sp - 1;
     }
     else if(strcmp(cmd, "top")==0)
     {
-         printf("%d\n",stack[sp-1]};
+         printf("%d\n",stack[sp-1]);
     }
+        }
         return 0;
 }
