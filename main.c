@@ -32,7 +32,7 @@ scanf("%9s",cmd);
         }
         else
         {
-             printf("Empty\n");
+             printf("EMPTY\n");
         }
     }
     else if(strcmp(cmd, "top")==0)
@@ -43,7 +43,7 @@ scanf("%9s",cmd);
      }
         else
      {
-        printf("Empty\n");
+        printf("EMPTY\n");
      }
         }
         }
