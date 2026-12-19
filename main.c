@@ -26,23 +26,24 @@ scanf("%9s",cmd);
     {
         if(sp>0)
         {
-        sp = sp - 1;
+              printf("%d\n",stack[sp-1]);
+              sp = sp - 1;
+            
         }
         else
         {
-            printf("%d\n",stack[sp-1]);
              printf("Empty\n");
         }
     }
     else if(strcmp(cmd, "top")==0)
-    {
+     {
         if(sp>0)
          printf("%d\n",stack[sp-1]);
-    }
+     }
         else
-    {
+     {
         printf("Empty\n");
-    }
+     }
         }
         return 0;
 }
