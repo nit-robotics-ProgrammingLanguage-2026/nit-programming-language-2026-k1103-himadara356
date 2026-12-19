@@ -26,7 +26,6 @@ scanf("%9s",cmd);
     {
         if(sp>0)
         {
-        scanf("%d",&stack[sp]);
         sp = sp - 1;
         }
     }
