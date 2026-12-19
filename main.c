@@ -30,7 +30,8 @@ scanf("%9s",cmd);
         }
         else
         {
-             printf("Empty");
+            printf("%d\n",stack[sp-1]);
+             printf("Empty\n");
         }
     }
     else if(strcmp(cmd, "top")==0)
@@ -40,7 +41,7 @@ scanf("%9s",cmd);
     }
         else
     {
-        printf("Empty");
+        printf("Empty\n");
     }
         }
         return 0;
