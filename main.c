@@ -29,7 +29,7 @@ scanf("%9s",cmd);
     }
     else if(strcmp(cmd, "top")==0)
     {
-         printf("%d\n",&stack[sp-1]);
+         printf("%d\n",stack[sp-1]);
     }
         }
         return 0;
