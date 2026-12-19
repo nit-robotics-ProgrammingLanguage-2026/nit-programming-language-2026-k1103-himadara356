@@ -46,5 +46,6 @@ scanf("%9s",cmd);
         printf("Empty\n");
      }
         }
+        }
         return 0;
 }
