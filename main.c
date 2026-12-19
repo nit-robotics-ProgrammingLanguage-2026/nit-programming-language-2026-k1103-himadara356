@@ -24,12 +24,20 @@ scanf("%9s",cmd);
     }
     else if(strcmp(cmd, "pop")==0)
     {
+        if(sp>0)
+        {
         scanf("%d",&stack[sp]);
         sp = sp - 1;
+        }
     }
     else if(strcmp(cmd, "top")==0)
     {
+        if(sp>0)
          printf("%d\n",stack[sp-1]);
+    }
+        else
+    {
+        printf("Empty");
     }
         }
         return 0;
