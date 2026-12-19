@@ -28,6 +28,10 @@ scanf("%9s",cmd);
         {
         sp = sp - 1;
         }
+        else
+        {
+             printf("Empty");
+        }
     }
     else if(strcmp(cmd, "top")==0)
     {
